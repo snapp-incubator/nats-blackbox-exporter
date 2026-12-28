@@ -12,7 +12,7 @@ require (
 	github.com/prometheus/client_golang v1.25.0
 	github.com/pterm/pterm v0.12.85
 	github.com/tidwall/pretty v1.3.1
-	github.com/urfave/cli/v3 v3.16.0
+	github.com/urfave/cli/v3 v3.16.3
 	go.uber.org/fx v1.24.0
 	go.uber.org/zap v1.28.0
 )
